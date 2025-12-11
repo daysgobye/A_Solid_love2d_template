@@ -70,6 +70,8 @@ View game:
 open http://localhost:8000/
 ```
 
+## First game from this template
+[electron dash](https://daysgobye.itch.io/electron-dash)
 ## License
 
 [MIT](LICENSE)
