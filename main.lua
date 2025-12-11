@@ -1,7 +1,7 @@
 local SceneryInit = require("lib.scenery.scenery")
 local color = require("utils.color")
 local scenery = SceneryInit(
-	{ path = "views.menue", key = "menu", default = "true" },
+	{ path = "views.menu", key = "menu", default = "true" },
 	{ path = "views.game", key = "game" },
 	{ path = "views.game_over", key = "game_over" }
 )
