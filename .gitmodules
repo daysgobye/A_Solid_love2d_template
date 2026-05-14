@@ -1,12 +1,6 @@
-[submodule "lib/breezefield"]
-	path = lib/breezefield
-	url = https://github.com/HDictus/breezefield
 [submodule "lib/scenery"]
-	path = lib/scenery
+	path = src/lib/scenery/scenery
 	url = git@github.com:paltze/scenery.git
-[submodule "lib/anim8"]
-	path = lib/anim8
-	url = git@github.com:kikito/anim8.git
 [submodule "src/lib/breezefield"]
 	path = src/lib/breezefield
 	url = git@github.com:HDictus/breezefield.git
