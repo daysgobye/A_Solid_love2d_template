@@ -5,6 +5,7 @@ local Camera = require("lib.cam")
 local game = {}
 local heroSheet
 local playerSheet
+local sprite
 local heroes = {}
 
 local player
@@ -86,7 +87,7 @@ function game:load()
 
 	-- ── Spawn instances ───────────────────────────────────────────
 	player.inst = playerSheet:newInstance("idle")
-
+	sprite = playerSheet:newSprite(1)
 	local W, H = love.graphics.getDimensions()
 	for i = 1, 50 do
 		local inst = heroSheet:newInstance(i % 3 == 0 and "idle" or "run")
@@ -178,6 +179,7 @@ function game:draw()
 
 	-- One flush → all sprite draws → one GPU call
 	Batchm8.flush("atlas")
+	sprite:draw(0, 0, false, false, 0, 10, 10)
 	for _, h in ipairs(heroes) do
 		h.inst:draw(h.x, h.y, h.hFlip, h.vFlip, 0, 10, 10)
 	end

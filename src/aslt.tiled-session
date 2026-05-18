@@ -1,0 +1,72 @@
+{
+    "activeFile": "assets/tiled/top_down_example.tmx",
+    "expandedProjectPaths": [
+        ".",
+        "assets/tiled",
+        "assets"
+    ],
+    "fileStates": {
+        "assets/tiled/floor.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "assets/tiled/platformer_example.tmx": {
+            "scale": 2.19873046875,
+            "selectedLayer": 2,
+            "viewCenter": {
+                "x": -0.2274039529202696,
+                "y": 128.02842549411503
+            }
+        },
+        "assets/tiled/platformer_example.tmx#floor": {
+            "scaleInDock": 1
+        },
+        "assets/tiled/platformer_example.tmx#walls": {
+            "scaleInDock": 1
+        },
+        "assets/tiled/top_down_example.tmx": {
+            "expandedObjectLayers": [
+                4
+            ],
+            "scale": 2,
+            "selectedLayer": 2,
+            "viewCenter": {
+                "x": 128.25,
+                "y": 7.25
+            }
+        },
+        "assets/tiled/top_down_example.tmx#floor": {
+            "scaleInDock": 1.5
+        },
+        "assets/tiled/top_down_example.tmx#walls": {
+            "scaleInDock": 1
+        },
+        "assets/tiled/walls.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        }
+    },
+    "last.exportedFilePath": "/home/cole/Work/games/A_solid_love_2d_template/src/levels",
+    "last.imagePath": "/home/cole/Work/games/A_solid_love_2d_template/src/assets/sprites",
+    "map.fixedSize": false,
+    "map.lastUsedExportFilter": "Lua files (*.lua)",
+    "map.lastUsedFormat": "tmx",
+    "map.tileHeight": 16,
+    "map.tileWidth": 16,
+    "openFiles": [
+        "assets/tiled/top_down_example.tmx",
+        "assets/tiled/floor.tsx",
+        "assets/tiled/walls.tsx"
+    ],
+    "project": "aslt.tiled-project",
+    "recentFiles": [
+        "assets/tiled/walls.tsx",
+        "assets/tiled/floor.tsx",
+        "assets/tiled/top_down_example.tmx"
+    ],
+    "tileset.lastUsedFormat": "tsx",
+    "tileset.tileSize": {
+        "height": 16,
+        "width": 16
+    }
+}

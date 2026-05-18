@@ -262,7 +262,6 @@ function Sheet:_push(frameIndex, x, y, hFlip, vFlip, r, sx, sy)
 	local oy = vFlip and self._fh or 0
 	self._batch:add(q, x, y, r or 0, scaleX, scaleY, ox, oy)
 end
-
 -- ─────────────────────────────────────────────────────────────
 --  Instance
 -- ─────────────────────────────────────────────────────────────
@@ -318,7 +317,14 @@ function Instance:update(dt)
 end
 
 --- Queue the current frame into the shared SpriteBatch.
-function Instance:draw(x, y, hFlip, vFlip, rotation, sx, sy)
+function Instance:draw(x, y, hFlip, vFlip, rotation, sx, sy, offsetX, offsetY)
+	if offsetX then
+		x = x + offsetX
+	end
+	if offsetY then
+		y = y + offsetY
+	end
+
 	self._sheet:_push(self._tmpl.frames[self._idx], x, y, hFlip, vFlip, rotation, sx, sy)
 end
 
@@ -413,7 +419,13 @@ function Sheet:newSprite(frameIndex)
 	return s
 end
 
-function Sprite:draw(x, y, hFlip, vFlip, rotation, sx, sy)
+function Sprite:draw(x, y, hFlip, vFlip, rotation, sx, sy, offsetX, offsetY)
+	if offsetX then
+		x = x + offsetX
+	end
+	if offsetY then
+		y = y + offsetY
+	end
 	self._sheet:_push(self._frameIndex, x, y, hFlip, vFlip, rotation, sx, sy)
 end
 
